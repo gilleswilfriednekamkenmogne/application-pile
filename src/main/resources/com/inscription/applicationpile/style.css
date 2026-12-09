@@ -1,0 +1,120 @@
+/* fond et carte */
+.fond {
+    -fx-background-color: linear-gradient(to bottom, #e8f1ff, #ffffff);
+}
+.carte {
+    -fx-background-color: white;
+    -fx-background-radius: 18;
+    -fx-padding: 28;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.18), 24, 0, 0, 8);
+}
+
+/* textes et icônes */
+.titre {
+    -fx-text-fill: #1d4ed8;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-graphic-text-gap: 10;
+}
+.etiquette {
+    -fx-text-fill: #1e3a8a;
+    -fx-font-weight: bold;
+    -fx-graphic-text-gap: 8;
+}
+.ikonli-font-icon {
+    -fx-icon-color: #2563eb;
+    -fx-icon-size: 15;
+}
+
+/* champs */
+.text-field {
+    -fx-background-color: #f5f8ff;
+    -fx-border-color: #cfdcf7;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 8;
+}
+.text-field:focused {
+    -fx-border-color: #2563eb;
+}
+
+/* boutons */
+.bouton-principal {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.bouton-principal:hover {
+    -fx-background-color: #1d4ed8;
+}
+.bouton-principal .ikonli-font-icon {
+    -fx-icon-color: white;
+}
+.bouton-secondaire {
+    -fx-background-color: white;
+    -fx-text-fill: #2563eb;
+    -fx-border-color: #2563eb;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.bouton-secondaire:hover {
+    -fx-background-color: #e8f1ff;
+}
+.radio-button {
+    -fx-text-fill: #1e3a8a;
+    -fx-font-size: 18px;
+}
+
+/* la pile */
+.pile {
+    -fx-alignment: center;
+    -fx-padding: 8;
+    -fx-border-color: #2563eb;
+    -fx-border-width: 0 3 3 3;
+}
+.case {
+    -fx-pref-width: 120;
+    -fx-pref-height: 28;
+    -fx-alignment: center;
+    -fx-background-color: #f5f8ff;
+    -fx-background-radius: 6;
+}
+.case-pleine {
+    -fx-background-color: #dbe8ff;
+    -fx-text-fill: #1e3a8a;
+}
+.case-sommet {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* zones, résultat, erreur */
+.zone {
+    -fx-pref-width: 110;
+    -fx-pref-height: 36;
+    -fx-alignment: center;
+    -fx-background-color: #f5f8ff;
+    -fx-border-color: #cfdcf7;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-text-fill: #1e3a8a;
+    -fx-font-size: 16px;
+}
+.resultat {
+    -fx-background-color: #f0fdf4;
+    -fx-text-fill: #16a34a;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 18;
+}
+.erreur {
+    -fx-background-color: #fef2f2;
+    -fx-text-fill: #dc2626;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12;
+}
